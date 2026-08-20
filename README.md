@@ -98,8 +98,11 @@ Royal Blue, terminal xterm oficial e interface YAD. Exemplo real do projeto:
 
 ## Apoie o projeto
 
-O KDu é software livre mantido por uma só pessoa desde 2009. Se a distribuição
-te ajudar, considere apoiar: **www.indexdata.com.br**
+**PLK — Projeto Linux KDu**, mantido desde 2009 na
+[www.indexdata.com.br](https://www.indexdata.com.br) pelo **SuporteTecnicoID**.
+
+Software livre, gratuito e independente. Se o GNU/Linux KDu te ajudar, considere
+apoiar o projeto e os serviços da Index Data.
 
 ## Licença
 

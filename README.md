@@ -86,6 +86,18 @@ efeitos 3D, VMs, aplicativos da época. Veja todas em
 passos, ferramentas exclusivas, desempenho e remasterização. Também no
 [wiki oficial do SourceForge](https://sourceforge.net/p/kduxp/wiki/Manual-do-KDu9/).
 
+## Aplicativos
+
+Ferramentas do KDu9 que também rodam em outros GNU/Linux, com instalador de
+1 clique (sem root) e desinstalador:
+
+| Aplicativo | O que faz | Baixar |
+|---|---|---|
+| **KDu9 Agendar** | Agenda falada, relatório Royal Blue, marcação em lote e backups automáticos | [pacote](../../releases) · [código](apps/KDu9-Agendar/) |
+| **KDu9 Resgate do GRUB** | Diagnóstico, backup e reparo do GRUB, patch de UUID e auditoria da ESP | [pacote](../../releases) · [código](apps/KDu9-Recuperacao-Grub/) |
+
+Veja [`apps/`](apps/) para instruções de instalação, requisitos e licença.
+
 ## Filosofia em código
 
 Cada script segue o padrão KDu9: cabeçalho com origem histórica, identidade

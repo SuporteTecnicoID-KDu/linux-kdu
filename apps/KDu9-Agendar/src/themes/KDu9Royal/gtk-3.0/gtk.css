@@ -1,0 +1,30 @@
+/* KDu9Royal — Royal Blue (igual ao relatorio do build) */
+window, dialog, .background {
+  background-color: #1a1a2e;
+  color: #e6edf3;
+}
+* {
+  color: #e6edf3;
+}
+button {
+  background-color: #4169E1;
+  color: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #2a4fa0;
+  padding: 4px 10px;
+}
+button:hover {
+  background-color: #5a7fe8;
+}
+button:active {
+  background-color: #2a4fa0;
+}
+entry, textview, text, .view {
+  background-color: #0d1117;
+  color: #e6edf3;
+}
+headerbar, .titlebar, .csd headerbar {
+  background-color: #4169E1;
+  color: #ffffff;
+}
+label { color: #e6edf3; }

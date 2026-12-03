@@ -8,6 +8,7 @@ instalador, desinstalador, tema, ícones e documentação.
 |---|---|---|
 | **KDu9 Agendar** | [`KDu9-Agendar/`](KDu9-Agendar/) | Agenda falada com relatório Royal Blue, marcação em lote e backups automáticos |
 | **KDu9 Resgate do GRUB** | [`KDu9-Recuperacao-Grub/`](KDu9-Recuperacao-Grub/) | Diagnóstico, backup e reparo do GRUB, patch de UUID e auditoria da ESP |
+| **KDu9 GitHub** | [`KDu9-GitHub/`](KDu9-GitHub/) | Painel gráfico para criar pastas, enviar arquivos e criar repositórios no GitHub |
 
 ## Instalação em 1 clique
 

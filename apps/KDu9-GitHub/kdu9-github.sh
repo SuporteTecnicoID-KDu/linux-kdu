@@ -9,7 +9,11 @@
 #   • envia um ou vários arquivos para uma pasta;
 #   • cria repositório novo;
 #   • mostra o que já existe numa pasta;
-#   • guarda o token com permissão 600 em ~/.config/kdu9/github.token.
+#   • NÃO grava o token no disco por padrão: ele fica só na memória, porque
+#     esta máquina é a MASTER e os clones não podem herdar o token. Quem quiser
+#     guardar precisa marcar a caixa "Guardar neste computador" (fica em
+#     ~/.config/kdu9/github.token, permissão 600).
+#     Alternativa sem arquivo: exportar KDU9_GITHUB_TOKEN antes de abrir.
 #
 # Requisitos: bash, yad, curl, jq (todos presentes no KDu9).
 # Uso: kdu9-github.sh   (ou duplo clique no ícone)
@@ -36,22 +40,36 @@ pergunta() { yad --question --title="$APP" --text="$1" --width=460 --center >/de
 
 # ---------------------------------------------------------------- token -----
 token_pedir() {
-    mkdir -p "$CONF_DIR"; chmod 700 "$CONF_DIR" 2>/dev/null || true
-    local t
-    t=$(yad --entry --title="$APP — token" --center --width=560 \
-        --text="Cole o token do GitHub.\n\nCrie em: github.com/settings/tokens\nEscopo necessário: <b>repo</b> (clássico) ou Contents: Read and write (fine-grained).\n\nO token fica em:\n$TOKEN_FILE  (permissão 600)" \
-        --hide-text --separator='' 2>/dev/null) || return 1
+    local dados t guardar
+    dados=$(yad --form --title="$APP — token" --center --width=620 \
+        --text="Cole o token do GitHub.\n\nCrie em: github.com/settings/tokens\nEscopo necessário: <b>repo</b> (clássico) ou Contents: Read and write (fine-grained).\n\nO token fica <b>somente na memória</b> e vale até fechar o painel.\nSe guardar no disco, ele vai junto com clones desta máquina." \
+        --field="Token:H" \
+        --field="Guardar neste computador (não use em máquina que vira clone):CHK" \
+        --separator='\t' 2>/dev/null) || return 1
+    IFS=$'\t' read -r t guardar <<< "$dados"
     t="$(printf '%s' "$t" | tr -d '[:space:]')"
     [ -n "$t" ] || return 1
-    ( umask 077; printf '%s' "$t" > "$TOKEN_FILE" )
-    chmod 600 "$TOKEN_FILE"
-    token_carregar
+    TOKEN="$t"
+    if [ "$guardar" = "TRUE" ]; then
+        mkdir -p "$CONF_DIR"; chmod 700 "$CONF_DIR" 2>/dev/null || true
+        ( umask 077; printf '%s' "$TOKEN" > "$TOKEN_FILE" )
+        chmod 600 "$TOKEN_FILE"
+    else
+        rm -f "$TOKEN_FILE"
+    fi
+    token_validar
 }
 
 token_carregar() {
-    [ -s "$TOKEN_FILE" ] || return 1
-    TOKEN="$(tr -d '[:space:]' < "$TOKEN_FILE")"
+    TOKEN="${KDU9_GITHUB_TOKEN:-}"
+    if [ -z "$TOKEN" ] && [ -s "$TOKEN_FILE" ]; then
+        TOKEN="$(tr -d '[:space:]' < "$TOKEN_FILE")"
+    fi
     [ -n "$TOKEN" ] || return 1
+    token_validar
+}
+
+token_validar() {
     local r
     r=$(api GET /user) || return 1
     USUARIO="$(printf '%s' "$r" | jq -r '.login // empty')"
@@ -202,11 +220,11 @@ menu() {
             --column="Ação" --column="Para que serve" --no-headers --print-column=1 \
             --separator='\t' \
             --button="Sair:1" --button="Trocar token:2" --button="Executar:0" \
-            -- "Repositórios|Ver meus repositórios e abrir no navegador" \
-            -- "Criar pasta|Cria uma pasta dentro de um repositório" \
-            -- "Enviar arquivos|Envia um ou vários arquivos para uma pasta" \
-            -- "Criar repositório|Cria um repositório novo na conta" \
-            -- "Ver conteúdo|Mostra pastas e arquivos de um repositório" 2>/dev/null)
+            -- "Repositórios"$'\t'"Ver meus repositórios e abrir no navegador" \
+            -- "Criar pasta"$'\t'"Cria uma pasta dentro de um repositório" \
+            -- "Enviar arquivos"$'\t'"Envia um ou vários arquivos para uma pasta" \
+            -- "Criar repositório"$'\t'"Cria um repositório novo na conta" \
+            -- "Ver conteúdo"$'\t'"Mostra pastas e arquivos de um repositório" 2>/dev/null)
         local rc=$?
         case "$rc" in
             1|252) exit 0 ;;

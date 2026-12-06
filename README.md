@@ -91,10 +91,12 @@ passos, ferramentas exclusivas, desempenho e remasterização. Também no
 Ferramentas do KDu9 que também rodam em outros GNU/Linux, com instalador de
 1 clique (sem root) e desinstalador:
 
-| Aplicativo | O que faz | Baixar |
+| Aplicativo | O que faz | Repositório |
 |---|---|---|
-| **KDu9 Agendar** | Agenda falada, relatório Royal Blue, marcação em lote e backups automáticos | [pacote](../../releases) · [código](apps/KDu9-Agendar/) |
-| **KDu9 Resgate do GRUB** | Diagnóstico, backup e reparo do GRUB, patch de UUID e auditoria da ESP | [pacote](../../releases) · [código](apps/KDu9-Recuperacao-Grub/) |
+| **KDu9 Agendar** | Agenda falada, relatório Royal Blue, marcação em lote e backups automáticos | [github.com/SuporteTecnicoID-KDu/kdu9-agendar](https://github.com/SuporteTecnicoID-KDu/kdu9-agendar) |
+| **KDu9 GitHub** | Painel gráfico para criar pastas, enviar arquivos e criar repositórios no GitHub | [github.com/SuporteTecnicoID-KDu/kdu9-github](https://github.com/SuporteTecnicoID-KDu/kdu9-github) |
+| **KDu9 Fallback** | Fallback automático de modelos para OpenCode quando há limite/quota (429) | [github.com/SuporteTecnicoID-KDu/KDu9-Fallback](https://github.com/SuporteTecnicoID-KDu/KDu9-Fallback) |
+| **KDu9 Resgate do GRUB** | Diagnóstico, backup e reparo do GRUB, patch de UUID e auditoria da ESP | [github.com/SuporteTecnicoID-KDu/KDu9-GRUB-Rescue](https://github.com/SuporteTecnicoID-KDu/KDu9-GRUB-Rescue) |
 
 Veja [`apps/`](apps/) para instruções de instalação, requisitos e licença.
 

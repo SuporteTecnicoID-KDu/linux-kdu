@@ -3,5 +3,5 @@
 Type=Application
 Name=KDu9 Agendar
 Exec=/opt/Scripts/Progs/KDu9-Sw-Center/Agenda/kdu9-agendar.sh
-Icon=appointment-new
+Icon=/opt/Scripts/Progs/KDu9-Sw-Center/Agenda/KDu9-Agendar.png
 Terminal=false

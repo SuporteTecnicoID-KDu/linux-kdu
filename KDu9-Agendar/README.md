@@ -27,6 +27,8 @@ Por padrão em `Agenda/Agendamentos/` (ao lado do script), ou em `~/.local/share
 - `kdu9-agendar.sh` — interface principal.
 - `kdu9-agenda-lembrete.sh` — vigia/lembrete.
 - `kdu9-agendar.desktop` — atalho de menu.
+- `KDu9-Agendar.png` — ícone/imagem principal do Agendar.
+- `KDu9-Agendar-Editar.png` — imagem de edição do Agendar.
 - `instalar.sh` — instalação simples.
 
 ## Licença

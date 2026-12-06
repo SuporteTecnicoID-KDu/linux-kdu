@@ -6,6 +6,8 @@ DEST="/opt/Scripts/Progs/KDu9-Sw-Center/Agenda"
 mkdir -p "$DEST" "$HOME/.local/bin" "$HOME/.local/share/applications" || exit 1
 cp -f "$ORIGEM/kdu9-agendar.sh" "$ORIGEM/kdu9-agenda-lembrete.sh" "$DEST/"
 chmod +x "$DEST/kdu9-agendar.sh" "$DEST/kdu9-agenda-lembrete.sh"
+cp -f "$ORIGEM/KDu9-Agendar.png" "$ORIGEM/KDu9-Agendar-Editar.png" "$DEST/"
+chmod +x "$DEST/KDu9-Agendar.png" "$DEST/KDu9-Agendar-Editar.png"
 # wrapper de compatibilidade
 cat > "$HOME/.local/bin/kdu9-agendar.sh" << 'W'
 #!/usr/bin/env bash

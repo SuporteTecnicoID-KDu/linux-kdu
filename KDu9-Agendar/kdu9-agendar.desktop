@@ -1,7 +1,0 @@
-#!/usr/bin/env xdg-open
-[Desktop Entry]
-Type=Application
-Name=KDu9 Agendar
-Exec=/opt/Scripts/Progs/KDu9-Sw-Center/Agenda/kdu9-agendar.sh
-Icon=/opt/Scripts/Progs/KDu9-Sw-Center/Agenda/KDu9-Agendar.png
-Terminal=false

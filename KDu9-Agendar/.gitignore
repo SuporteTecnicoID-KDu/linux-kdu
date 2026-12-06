@@ -1,9 +1,0 @@
-# Dados pessoais / gerados em uso (não publicar)
-Agendamentos/
-Backups/
-*.log
-.lembrete-*
-*.BAK*
-*.bak*
-*.orig*
-*.conf

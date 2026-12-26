@@ -13,7 +13,7 @@ identidade visual própria (Royal Blue `#4169E1`), painéis de programas em YAD,
 scripts shell com voz, sons e animações — tudo feito à mão, linha por linha,
 durante mais de 15 anos.
 
-## Linha do tempo — 16 anos de evolução
+## Linha do tempo — "Hoje-25-12-2026" -> 17 anos de evolução...
 
 Cada versão abaixo existe fisicamente: **todos os DVDs originais estão preservados**.
 

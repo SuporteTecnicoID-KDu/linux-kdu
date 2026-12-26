@@ -1,7 +1,7 @@
 # GNU/Linux KDu9 — Ion-Final
 
-> Uma distribuição brasileira construída desde 2009 por um único desenvolvedor,
-> agora com apoio de assistentes de IA (Gemini e ZCode).
+> Uma distribuição brasileira construída e mantida desde 2009 por um único desenvolvedor,
+> agora com apoio de assistentes de IA (Muse e IAs by opencode).
 
 **Site:** www.indexdata.com.br · **Projeto:** Linux KDu (Index Data)
 
@@ -26,13 +26,13 @@ Cada versão abaixo existe fisicamente: **todos os DVDs originais estão preserv
 | KDu 5.0–6.0 | 5.0 · 6.0 |
 | KDu 7.0 | RV1 · RV2 · RV3 · RV4 · RV5 · RV6 · RV7 |
 | KDu 8.0 | 8.0 |
-| KDu 9.0 (atual) | 9.0 · RV1 · RV2 · **RV3 — Ion-Final** |
+| KDu 9.0 (atual) | 9.0 · RV1 · RV2 · RV3 ...· **RV5 — Ion-Final-Voz** |
 
 *(e outras versões intermediárias no caminho)*
 
-## O que é o KDu9-Ion-Final
+## O que é o KDu9-Ion-Final   (Rv5)
 
-- **Base:** GNU/Linux (kernel custom 7.1.2) com KDE/Plasma
+- **Base:** GNU/Linux (kernel custom 7.4) com KDE/Plasma
 - **Remasterização própria:** scripts sobre `penguins-eggs` que transformam o
   sistema instalado numa ISO live instalável em poucos minutos
 - **Instalador leve via rsync** — rápido, sem dependências pesadas

@@ -57,7 +57,7 @@ Cada versão abaixo existe fisicamente: **todos os DVDs originais estão preserv
 |---|---|
 | ![](imgs/KDu9_Gemini.png) | ![](imgs/KDu9_Terminal-Show.png) |
 
-| Remaster — criação da ISO | DVD do KDuXP (acervo físico) |
+| Remaster Relatorio na Rv5 — criação da ISO | DVD do KDuXP (acervo físico) |
 |---|---|
 | ![](imgs/KDu9-Remaster.png) | ![](imgs/DVD-KDuXP-InBox.jpeg) |
 
